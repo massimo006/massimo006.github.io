@@ -1,0 +1,115 @@
+---
+title: "All talks"
+---
+
+[← Massimo Grassi](index.qmd)
+
+Talks given in Italian keep their original title. Where available, a link to the slides is given next to each talk.
+
+## Invited talks at international conferences
+
+- June 2026 · *Everything is cool when you are part of a team*. Pre-conference event, 9th Conference of the Mathematical Cognition and Learning Society, Padua.
+- September 2022 · *A listening experiment comparing the timbre of two Stradivari with other violins* (with Carlo Rozzi). Violin Society of America, online.
+- August 2021 · *Basic facts on sound perception*. The Audible Universe, Lorentz Center, Leiden (online).
+- June 2020 · *The way we were, the way we would like to be. Open science: a brief recap*. Think Open 2020, CIMeC, University of Trento (online).
+- July 2008 · *Size from sound: balls of different masses dropped from different heights*. Acoustics08, Paris.
+- August 2001 · *On phenomenology of sound events*. Satellite event of the 7th International Conference on Auditory Display, Espoo, Finland.
+- July 2000 · *On the perception of mistuned scales* and *Perception of duration of sound increasing or decreasing in amplitude*. Padua–Freiburg Tag, University of Freiburg, Germany.
+
+## Talks at international conferences
+
+- November 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. 34th Symposium on Perception and Cognition, Trieste.
+- September 2025 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. ESCOP 2025, 24th Conference of the European Society for Cognitive Psychology, Sheffield, UK.
+- October 2024 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. 3rd Big Team Science Conference (online).
+- May 2024 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. 12th Triennial Conference of the European Society for the Cognitive Sciences of Music, York, UK.
+- July 2022 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. 22nd Scientific Conference of the Society for Gestalt Theory and its Applications (GTA), Trieste.
+- September 2015 · *The relationship between auditory and cognitive performance in older musicians*. British Society of Audiology, Cardiff, UK.
+- October 2010 · *The subjective duration of audiovisual looming and receding objects*. Fechner Day 2010, Padua.
+- August 2007 · *Streaming or bouncing? Attention does not explain the bounce-inducing effect*. 30th European Conference on Visual Perception (ECVP), Arezzo.
+- May 2003 · *From sound to size: a research in ecological acoustics*. 145th Meeting of the Acoustical Society of America, Nashville, USA.
+
+## Invited talks at national conferences and meetings
+
+- December 2026 · *«Il dormiglione» di Woody Allen: come è cambiata la scienza dal 2000 al 2025*. «Cara Scienza: pubblicare tra modelli e costi (in)sostenibili», study morning organised by the University Library Centre and the Open Science Committee, University of Padua.
+- December 2026 · *La ricerca psicologica. Tra produzione empirica e costruzione teorica. Serve una riflessione?* Round table organised by the Italian Psychological Association (AIP), Roma Tre University, Rome.
+- February 2026 · *Science of the past, present and future: monitoring a change of scientific paradigm*. Retreat of the PhD programme in Animal and Food Science, University of Padua, Palazzo Grassi, Chioggia.
+- November 2025 · *Publish and flourish: how to resist the publish or perish system and live a peaceful life*. Retreat of the PhD programme in Neuroscience, University of Padua, Botanical Garden, Padua.
+- October 2025 · *Quando l'udito influenza la vista*. Conference «Nel prisma del suono: Multimodalità percettive e ibridi sensoriali», University of Verona.
+- June 2025 · *Psicologia e scienze forensi: le origini della ricerca empirica della mente in Italia*. 7th National Conference of Legal Psychology, Padua.
+- April 2025 · *I miraggi uditivi. La decodifica del parlato degradato nelle registrazioni*. Italian School for the Judiciary (Scuola Superiore della Magistratura), course «Diritto e neuroscienze», Cagliari.
+- January 2025 · *Science of the past, present and future: monitoring a change of scientific paradigm*. Department of Biomedical, Surgical and Dental Sciences, University of Milan.
+- November 2024 · *2021–2024: monitoring a change in the scientific paradigm*. Retreat of the PhD programme in Theoretical and Applied Neuroscience, University of Camerino, Hermitage of Camaldoli, Naples.
+- November 2023 · *The way we were, the way we would like to be. Open science: monitoring a change in the scientific paradigm*. Opening lecture of the 2023–2024 academic year, PhD programme in Social Sciences, University of Genoa.
+- January 2023 · *The way we were, the way we will be. Open Science: a change in the scientific paradigm*. Distinguished Lecture, Padova Neuroscience Center, University of Padua.
+- September 2019 · *Open Science: toward a change in the scientific paradigm*. Open Statistics: Methods and Thinking in Psychological Research, University of Bologna, Cesena.
+- November 2017 · *La psicologia di Cesare Musatti*. Round table on the 120th anniversary of Cesare Musatti's birth, Municipality of Dolo.
+- October 2015 · *Musica e difficoltà di apprendimento*. 24th AIRIPA Conference, Pesaro.
+- June 2010 · *Nuovi strumenti bibliografici per la psicologia del futuro*. 10th Congressino di Primavera, Medana, Slovenia.
+
+## Talks at national conferences
+
+- September 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. 5th meeting of the Italian Network of Neuroscience and Music (Neuromus.it), Ca' Foscari University of Venice.
+- April 2026 · *La scienza di ieri e di oggi: come è cambiato il paradigma scientifico da Medana 2001 a Gemona 2026*. Congressino di Primavera, Gemona del Friuli.
+- October 2025 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. 4th meeting of the Italian Network of Neuroscience and Music (Neuromus.it), Roma Tre University, Rome.
+- October 2024 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. 2nd Conference of the Italian section of ESCOP, Frosinone.
+- September 2024 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. 30th Conference of the Experimental Psychology section of the Italian Psychological Association (AIP), Noto.
+- September 2023 · Symposium co-organiser (with Giulia Calignano): *Experience of multi-laboratory projects: challenges and solutions for a collaborative science*. 29th Conference of the Experimental Psychology section of AIP, Lucca.
+- September 2021 · *The way we were, the way we would like to be. From the replication crisis to open science*. 17th Conference of the Social Psychology section of AIP, Brescia.
+- September 2021 · *The way we were, the way we would like to be. From the replication crisis to open science*. 27th Conference of the Experimental Psychology section of AIP, Lecce.
+- June 2017 · *Scienza e rivoluzione: crisi della riproducibilità e open science*. Congressino di Primavera, Venice.
+- February 2017 · *What is Open Science and why we are talking about it here today*. Workshop «Open Science: for a better Science», Padua.
+- October 2015 · Symposium organiser: *Musica e difficoltà di apprendimento*. 24th AIRIPA Conference, Pesaro.
+- September 2015 · *The relationship between auditory and cognitive performance in older musicians*. 21st Conference of the Experimental Psychology section of AIP, Rovereto.
+- September 2012 · *La relazione tra abilità uditive e cognitive in giovani, giovani-anziani e grandi-vecchi*. 18th Conference of the Experimental Psychology section of AIP, Chieti.
+- September 2011 · *La durata soggettiva di stimoli audiovisivi in avvicinamento ed allontanamento*. 17th Conference of the Experimental Psychology section of AIP, Catania.
+- February 2009 · *Cosa pensano, credono e sanno le matricole della psicologia*. 3rd Conference on Teaching Psychology, Padua.
+- June 2008 · *Audiovisual bounce-inducing effect: when sound congruence affects grouping in vision*. 8th Congressino di Primavera, Medana, Slovenia.
+- June 2007 · *Audiovisual bounce-inducing effect: attention alone does not explain why the discs are bouncing*. 7th Congressino di Primavera, Medana, Slovenia.
+- June 2005 · *Scale musicali stonate: i non musicisti non sanno cosa sia intonato o stonato*. 5th Congressino di Primavera, Medana, Slovenia.
+- March 2005 · *Can we see objects with our ears? Size estimates from sound of balls dropped on plates*. Symposium in honour of Irving Biederman, «Le basi neurali del riconoscimento di oggetti», Padua.
+- June 2004 · *Auditory looming: sopravvalutazione dei suoni di avvicinamento o sottovalutazione dei suoni d'allontanamento?* Congressino di Primavera, Medana, Slovenia.
+- September 2003 · *Dal suono di un oggetto alla sua dimensione: percezione diretta o indiretta?* Conference of the Experimental Psychology section of AIP, Bari.
+- June 2003 · *Psicoacustica ecologica: che palle! Riconoscere la grandezza di sfere a partire dal loro suono*. 3rd Congressino di Primavera, Medana, Slovenia.
+- September 1997 · *La percezione tonale*. Permanent Seminar on the Philosophy of Music, University of Milan, Gargnano.
+
+## Invited seminars abroad
+
+- May 2022 · *From the replication crisis in psychology to Open Science. Are empirical sciences facing a change in the scientific paradigm?* Ionian University, Corfu, Greece.
+- July 2020 · *The subjective duration of ramped and damped sounds*. McMaster Institute for Music and the Mind, McMaster University, Canada (online).
+- December 2009 · *Looking at the world with your ears. Can we get the size of an object from its sound?* University of Sussex, Brighton, UK.
+
+## Invited seminars in Italy
+
+- September 2025 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. Department of Life Sciences, University of Trieste.
+- June 2022 · *Cognitive abilities of musicians and nonmusicians: perception, memory and intelligence*. Conference «Voci di dentro e di fuori», Pollini Conservatory, Padua.
+- February 2022 · *The way we were, the way we would like to be. Open science: a brief recap*. Italian PhD Students' Association (ADI), online.
+- December 2019 · *Open Science: toward a change in the scientific paradigm*. CIMeC, University of Trento.
+- May 2018 · *Reproducibility crisis, open science and (possibly) a new scientific paradigm?* Department of Life Sciences, University of Trieste.
+- December 2015 · *Le abilità uditive di pazienti con impianto cocleare*. Fondazione IRCCS Ca' Granda, Ospedale Maggiore Policlinico, Milan.
+
+## Summer schools
+
+- October 2023 · *The way we were, the way we would like to be. Open science: monitoring a change in the scientific paradigm*. Summer school «Starting a grant proposal: from idea to practice», University of Milano-Bicocca, Milan.
+- July 2022 · *The way we were, the way we would like to be. Open science: a brief recap*. Summer school «Starting a grant proposal: from idea to practice (GPIP)», University of Milano-Bicocca, Villa Grumello, Como.
+
+## Departmental seminars
+
+- October 2024 · *Do musicians have better short-term memory than nonmusicians? A multi-lab study*. Psicostat seminar, School of Psychology, University of Padua.
+- March 2020 · *Open Science: toward a change in the scientific paradigm*. Department of General Psychology, University of Padua (online).
+- January 2017 · *The relationship between auditory performance and cognitive performance in older musicians*. Department of General Psychology, University of Padua.
+- February 2003 · *Durata percettiva di suoni crescenti o calanti in intensità*. Department of General Psychology, University of Padua.
+- October 2002 · *From sound to size: few experiments on ecological acoustics*. Department of Developmental Psychology and Socialisation, University of Padua.
+- January 2001 · *Perception of the duration of sounds with increasing or decreasing amplitude*. Department of General Psychology, University of Padua.
+- March 2000 · *Percezione di suoni cangianti per livello di pressione sonora*. Department of General Psychology, University of Padua.
+- January 1998 · *Scale musicali stonate*. Interdepartmental Centre for Cognitive Research, University of Padua.
+- December 1996 · *Scale musicali stonate*. E. Tomadini Conservatory, Udine.
+
+## Posters
+
+- August 2006 · 9th International Conference on Music Perception and Cognition, Bologna.
+- June 2002 · 143rd Meeting of the Acoustical Society of America, Pittsburgh, USA.
+- October 2001 · Fechner Day 2001, 17th Annual Meeting of the International Society for Psychophysics, Leipzig, Germany.
+- September 2000 · British Society of Audiology, Short Papers Meeting on Experimental Studies of Hearing and Deafness, Keele, UK.
+- September 1998 · 12th Colloquium on Musical Informatics, Gorizia.
+- May 1998 · Symposium of Music and Cognition: Relevance for Music Composing, Rome.
+- November 1997 · Conference on the Psychology of Perception in memory of Fabio Metelli, University of Padua.

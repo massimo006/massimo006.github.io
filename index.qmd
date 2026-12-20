@@ -70,7 +70,7 @@ Can we tell the physical properties of an object from its sound?
 
 ::: {.linea}
 **Subjective duration**\
-Why do sounds with the same physical duration seem to last different amounts of time? For example, sounds that fade out are perceived as shorter than sounds that fade in.
+Why do sounds with the same physical duration have different subjective durations?
 
 [Representative publication]{.etichetta} Grassi, M., Darwin, C. J. (2006). The subjective duration of ramped and damped sounds. *Perception & Psychophysics*, 68, 1382–1392.\
 [DOI](https://doi.org/10.3758/BF03193737){.link}
@@ -113,10 +113,11 @@ I develop free software for psychoacoustic experiments and auditory threshold es
 
 ## Recent talks {#talks}
 
-- December 2026 · *«Il dormiglione» di Woody Allen: come è cambiata la scienza dal 2000 al 2025*. «Cara scienza» workshop, University of Padua.
+For the full list of talks, [click here](talks.qmd).
+
+- December 2026 · *«Il dormiglione» di Woody Allen: come è cambiata la scienza dal 2000 al 2025*. «Cara Scienza» study morning, University of Padua.
+- December 2026 · *La ricerca psicologica. Tra produzione empirica e costruzione teorica. Serve una riflessione?* Round table, Italian Psychological Association (AIP), Roma Tre University, Rome.
 - November 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. 34th Symposium on Perception and Cognition, Trieste.
-- September 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. Neuromus.it, Ca' Foscari University of Venice.
-- June 2026 · *Everything is cool when you are part of a team*. Mathematical Cognition and Learning Society, Padua.
 
 ## Away from the lab {#leisure}
 

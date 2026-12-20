@@ -4,6 +4,7 @@ Sito personale fatto con Quarto. I testi sono nei file `.qmd`:
 
 - `index.qmd`: home (bio, CV, pubblicazioni selezionate, talk, contatti)
 - `publications.qmd`: tutte le pubblicazioni
+- `talks.qmd`: tutti i talk
 - `_quarto.yml`: titolo del sito e menu
 - `styles.css`: stile in bianco e nero (di solito non serve toccarlo)
 - `foto.jpg`: la foto
@@ -20,3 +21,8 @@ Sito personale fatto con Quarto. I testi sono nei file `.qmd`:
 1. Modifica `index.qmd` o `publications.qmd`.
 2. In RStudio premi **Render Website** (Build), oppure da terminale: `quarto render`.
 3. Carica le modifiche su GitHub (con GitHub Desktop: Commit, poi Push).
+
+## Aggiungere le slide a un talk
+
+In `talks.qmd`, alla fine della riga del talk, aggiungi per esempio:
+`[Slides](https://doi.org/10.5281/zenodo.XXXXXXX){.badge}`
