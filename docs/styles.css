@@ -51,3 +51,5 @@ img.foto-libera { width: 200px; max-width: 100%; filter: grayscale(1); margin-to
 .social a { text-decoration: none; color: #111; }
 .social a:hover, .navbar .nav-link:hover { color: #555 !important; }
 svg.bsky { vertical-align: -0.125em; }
+.social-top { margin-top: 0; margin-bottom: 1.2em; }
+#title-block-header { margin-top: 3em; }

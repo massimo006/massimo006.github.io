@@ -2,6 +2,8 @@
 title: "All publications"
 ---
 
+[← Massimo Grassi](index.qmd)
+
 Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ), [ORCID](https://orcid.org/0000-0002-3784-2784), [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) and [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012). Labels mark registered reports and preregistered studies; *Open data* and *Open materials* link to the repository.
 
 ## Journal articles
