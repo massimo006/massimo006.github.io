@@ -20,8 +20,6 @@ I work on the psychology of perception, particularly auditory perception, music 
 
 Since 2017 I have promoted open science and reproducible research: I am a founding member of the Italian Reproducibility Network and Vice-President of the Italian Psychological Association (AIP). Last but not least, I am the mind behind the Cognitive Science Arena, a small conference held every year in the Alps and fully dedicated to early-career researchers.
 
-I believe that psychological science has reached a point where it needs to change the way it works. Many of the questions we care about are too big for a single lab, and our findings are only as good as their reproducibility. This is why I strongly support open science and collective ways of doing research, such as multi-lab studies and consensus conferences. It is also why I have always developed free software tools for the research community, and why I have worked in, and with, scientific societies. Science is a social enterprise: it moves forward when we work together, share what we do and let others check it.
-
 ## CV {#cv}
 
 - [Full CV as a Google Doc](https://docs.google.com/document/d/1OxVcGgDIuGOTDVjOH7cDvC5ffcxU2mWvgk89Sh3XE9M/view): always up to date.
