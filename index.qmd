@@ -56,21 +56,24 @@ How do we map sound attributes such as pitch, loudness and brightness onto space
 **Multisensory and cross-modal perception**\
 Can sounds change what we see?
 
-[Representative publication]{.etichetta} Grassi, M., Casco, C. (2009). Audiovisual bounce-inducing effect: attention alone does not explain why the discs are bouncing. *Journal of Experimental Psychology: Human Perception and Performance*, 35, 235–243.
+[Representative publication]{.etichetta} Grassi, M., Casco, C. (2009). Audiovisual bounce-inducing effect: attention alone does not explain why the discs are bouncing. *Journal of Experimental Psychology: Human Perception and Performance*, 35, 235–243.\
+[DOI](https://doi.org/10.1037/a0013031){.link}
 :::
 
 ::: {.linea}
 **Ecological acoustics**\
 Can we tell the physical properties of an object from its sound?
 
-[Representative publication]{.etichetta} Grassi, M. (2005). Do we hear size or sound? Balls dropped on plates. *Perception & Psychophysics*, 67, 274–284.
+[Representative publication]{.etichetta} Grassi, M. (2005). Do we hear size or sound? Balls dropped on plates. *Perception & Psychophysics*, 67, 274–284.\
+[DOI](https://doi.org/10.3758/BF03206491){.link}
 :::
 
 ::: {.linea}
 **Subjective duration**\
 Why do sounds with the same physical duration seem to last different amounts of time? For example, sounds that fade out are perceived as shorter than sounds that fade in.
 
-[Representative publication]{.etichetta} Grassi, M., Darwin, C. J. (2006). The subjective duration of ramped and damped sounds. *Perception & Psychophysics*, 68, 1382–1392.
+[Representative publication]{.etichetta} Grassi, M., Darwin, C. J. (2006). The subjective duration of ramped and damped sounds. *Perception & Psychophysics*, 68, 1382–1392.\
+[DOI](https://doi.org/10.3758/BF03193737){.link}
 :::
 
 ::: {.linea}
@@ -93,7 +96,8 @@ I run direct replications of classic findings, and contribute to registered repo
 **Tools for psychology and psychoacoustics**\
 I develop free software for psychoacoustic experiments and auditory threshold estimation, from MATLAB toolboxes to web apps that run on any device.
 
-[Representative publication]{.etichetta} Grassi, M., Soranzo, A. (2009). MLP: a MATLAB toolbox for rapid and reliable auditory threshold estimation. *Behavior Research Methods*, 41, 20–28.
+[Representative publication]{.etichetta} Grassi, M., Soranzo, A. (2009). MLP: a MATLAB toolbox for rapid and reliable auditory threshold estimation. *Behavior Research Methods*, 41, 20–28.\
+[DOI](https://doi.org/10.3758/BRM.41.1.20){.link}
 :::
 
 ## Tools and data {#tools}
