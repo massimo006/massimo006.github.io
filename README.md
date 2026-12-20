@@ -11,7 +11,7 @@ Sito personale fatto con Quarto. I testi sono nei file `.qmd`:
 
 ## Da fare prima di pubblicare
 
-1. Il CV completo è un documento Google Drive (link in `index.qmd`, sezione CV).
+1. Il CV completo è un documento Google Drive (link in `index.qmd`, sezione CV); `cv-grassi.pdf` è una copia in PDF da sostituire ogni tanto.
 2. Aggiungi i link a dati e script mancanti, per esempio:
    `[Data and code](https://osf.io/xxxxx/){.link}`
 

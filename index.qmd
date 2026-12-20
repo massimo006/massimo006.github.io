@@ -22,13 +22,10 @@ Since 2017 I have promoted open science and reproducible research: I am a foundi
 
 ## CV {#cv}
 
-2018–present · Associate Professor, University of Padua\
-2006–2018 · Assistant Professor, University of Padua\
-2003–2006 · Postdoctoral Research Fellow, University of Udine\
-2004 · PhD in Experimental Psychology, University of Padua\
-National Scientific Qualification as Full Professor (11/E1)
+- [Full CV as a Google Doc](https://docs.google.com/document/d/1OxVcGgDIuGOTDVjOH7cDvC5ffcxU2mWvgk89Sh3XE9M/view): always up to date.
+- [Full CV as a PDF](cv-grassi.pdf): a snapshot, which may be less recent than the Google Doc.
 
-[Full CV (in Italian)](https://docs.google.com/document/d/1OxVcGgDIuGOTDVjOH7cDvC5ffcxU2mWvgk89Sh3XE9M/view)
+Both versions are in Italian.
 
 ## Selected publications {#publications}
 
