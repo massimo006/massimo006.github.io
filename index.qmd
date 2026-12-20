@@ -25,21 +25,32 @@ National Scientific Qualification as Full Professor (11/E1)
 ## Selected publications {#publications}
 
 1. Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30.\
-   [DOI](https://doi.org/10.1177/25152459251379432){.link}
+   [DOI](https://doi.org/10.1177/25152459251379432){.link} [Registered report]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
 
 2. Talamini, F.\*, Grassi, M.\*, Altoè, G., et al. (2026). Music Ensemble: a large dataset on musicianship, cognition, and personality in musicians and nonmusicians. *Scientific Data*.\
-   [DOI](https://doi.org/10.1038/s41597-026-06654-0){.link}
+   [DOI](https://doi.org/10.1038/s41597-026-06654-0){.link} [Preregistered]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
 
 3. Grassi, M., Felline, A., Orlandi, N., Toffanin, M., Goli, G. P., Senyuva, H. A., Migliardi, M., Contemori, G. (2024). PSYCHOACOUSTICS-WEB: a free online tool for the estimation of auditory thresholds. *Behavior Research Methods*.\
    [DOI](https://doi.org/10.3758/s13428-024-02430-3){.link} [Online tool](https://psychoacoustics.dpg.psy.unipd.it/sito/){.link}
 
 4. Grassi, M., Crotti, C., Giofrè, D., Boedker, I., Toffalini, E. (2020). Two replications of Raymond, Shapiro, and Arnell (1992), The Attentional Blink. *Behavior Research Methods*.\
-   [DOI](https://doi.org/10.3758/s13428-020-01457-6){.link} [Data and code (OSF)](https://osf.io/hp9nk/){.link}
+   [DOI](https://doi.org/10.3758/s13428-020-01457-6){.link} [Preregistered]{.badge} [Open materials](https://osf.io/hp9nk/){.badge}
 
 5. Talamini, F., Altoè, G., Carretti, B., Grassi, M. (2017). Musicians have better memory than nonmusicians: A meta-analysis. *PLoS ONE*, 12(10), e0186773.\
    [DOI](https://doi.org/10.1371/journal.pone.0186773){.link}
 
 [All publications](publications.qmd) · [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ) · [ORCID](https://orcid.org/0000-0002-3784-2784) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) · [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012)
+
+## Tools and data {#tools}
+
+**PSYCHOACOUSTICS-WEB** · A free online tool for estimating auditory thresholds (frequency, intensity and duration discrimination, gap detection, amplitude-modulation detection). It runs in any web browser, on computers, tablets and phones.\
+[Open the tool](https://psychoacoustics.dpg.psy.unipd.it/sito/){.link}
+
+**MLP toolbox** · A MATLAB toolbox for fast and reliable estimation of auditory thresholds with the maximum-likelihood procedure.\
+[Go to the toolbox](https://dpg.unipd.it/en/mlp/mlp-toolbox){.link}
+
+**Music Ensemble** · The OSF project of the multi-lab study on musicians and nonmusicians: 35 research units, 16 countries.\
+[OSF project](https://osf.io/y97t3/overview){.link}
 
 ## Recent talks {#talks}
 
@@ -47,6 +58,12 @@ National Scientific Qualification as Full Professor (11/E1)
 - November 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. 34th Symposium on Perception and Cognition, Trieste.
 - September 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. Neuromus.it, Ca' Foscari University of Venice.
 - June 2026 · *Everything is cool when you are part of a team*. Mathematical Cognition and Learning Society, Padua.
+
+## Away from the lab {#leisure}
+
+I will drop almost anything to paddle in the Venetian lagoon, where I go sea kayaking and Venetian rowing. If you come to Padua to visit me, there is a good chance I will take you paddling with me.
+
+![](kayak.jpg){.foto-libera fig-alt="Massimo Grassi sea kayaking in the Venetian lagoon, with Venice on the horizon"}
 
 ## Contact {#contact}
 

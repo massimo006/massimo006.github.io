@@ -10,6 +10,8 @@ website:
         text: Home
       - href: publications.qmd
         text: Publications
+      - href: index.qmd#tools
+        text: Tools
       - href: index.qmd#talks
         text: Talks
       - href: index.qmd#contact

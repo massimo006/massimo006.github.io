@@ -2,7 +2,7 @@
 title: "All publications"
 ---
 
-Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ), [ORCID](https://orcid.org/0000-0002-3784-2784), [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) and [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012). Where available, links to data and code are given next to each article.
+Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ), [ORCID](https://orcid.org/0000-0002-3784-2784), [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) and [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012). Labels mark registered reports and preregistered studies; *Open data* and *Open materials* link to the repository.
 
 ## Journal articles
 
@@ -13,18 +13,22 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 
 ### 2026
 
-- Mariconda, A., Grassi, M., Guiotto Nai Fovino, L., Agostini, T., Murgia, M., Prpic, V. (2026). Exploring the potential interplay between pitch and loudness in the SMARC effect: A registered report. *Attention, Perception & Psychophysics*. [DOI](https://doi.org/10.3758/s13414-026-03379-5)
+- Mariconda, A., Grassi, M., Guiotto Nai Fovino, L., Agostini, T., Murgia, M., Prpic, V. (2026). Exploring the potential interplay between pitch and loudness in the SMARC effect: A registered report. *Attention, Perception & Psychophysics*. [DOI](https://doi.org/10.3758/s13414-026-03379-5)\
+  [Registered report]{.badge}
 - Ecarnot, F., Brattico, E., Camurri, A., et al. (2026). The sound of longevity: Music and technology for healthy aging. *Aging Clinical and Experimental Research*. [DOI](https://doi.org/10.1007/s40520-026-03410-7)
 - Román-Caballero, R., Başkent, D., Caclin, A., et al. (2026). Common evidence, multiple interpretations: Commentaries on a multilab study on musicians' short-term memory. *Advances in Methods and Practices in Psychological Science*. [DOI](https://doi.org/10.1177/25152459261445951)
-- Talamini, F.\*, Grassi, M.\*, Altoè, G., et al. (2026). Music Ensemble: a large dataset on musicianship, cognition, and personality in musicians and nonmusicians. *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-026-06654-0)
+- Talamini, F.\*, Grassi, M.\*, Altoè, G., et al. (2026). Music Ensemble: a large dataset on musicianship, cognition, and personality in musicians and nonmusicians. *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-026-06654-0)\
+  [Preregistered]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
 - Toniolo, R., Zanella, A., Cottinelli, A., Liuzzi, G., Ricciardi, S., Grassi, M., Delle Monache, S. (2026). AMACA: Astronomy education with a multi-sensory, accessible, and circular approach. *International Journal of Science Education, Part B*. [DOI](https://doi.org/10.1080/21548455.2025.2594048)
 - Talamini, F., Schellenberg, E. G., Grassi, M., Lima, C. F. (2026). Musical expertise and cognitive abilities: No advantage for professionals over amateurs. *Royal Society Open Science*. [DOI](https://doi.org/10.1098/rsos.251613)
 - Grassi, M., Vaccaro, M. G., Sartori, G. (2026). La comprensione di intercettazioni poco intellegibili: non sempre è bene credere alle proprie orecchie. *Ordines*, 1, 176–198.
 
 ### 2025
 
-- Henry, M. J., Obleser, J., Crusey, M., et al. (2025). How strong is the rhythm of perception? A registered replication of Hickok, Farahbod and Saberi (2015). *Royal Society Open Science*, 12(4), 220497. [DOI](https://doi.org/10.1098/rsos.220497)
-- Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30. [DOI](https://doi.org/10.1177/25152459251379432)
+- Henry, M. J., Obleser, J., Crusey, M., et al. (2025). How strong is the rhythm of perception? A registered replication of Hickok, Farahbod and Saberi (2015). *Royal Society Open Science*, 12(4), 220497. [DOI](https://doi.org/10.1098/rsos.220497)\
+  [Registered report]{.badge}
+- Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30. [DOI](https://doi.org/10.1177/25152459251379432)\
+  [Registered report]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
 - Costa, C., Pezzetta, R., Toffalini, E., Grassi, M., et al. (2025). Enhancing the quality and reproducibility of research: Preferred Evaluation of Cognitive And Neuropsychological Studies – The PECANS statement for human studies. *Behavior Research Methods*.
 - Priftis, K., Gasparre, D., Carazzolo, D., Vaccaro, V., Toffano, R., Pitteri, M., Grassi, M. (2025). Digit span and bisyllabic non-word span: Italian norms. *Journal of Neuropsychology*. [DOI](https://doi.org/10.1111/jnp.12420)
 
@@ -37,7 +41,8 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 
 ### 2023
 
-- Kekecs, Z., Palfi, B., Szaszi, B., et al. (2023). Raising the value of research studies in psychological science by increasing the credibility of research reports: The Transparent Psi Project. *Royal Society Open Science*, 10, 191375. [DOI](https://doi.org/10.1098/rsos.191375)
+- Kekecs, Z., Palfi, B., Szaszi, B., et al. (2023). Raising the value of research studies in psychological science by increasing the credibility of research reports: The Transparent Psi Project. *Royal Society Open Science*, 10, 191375. [DOI](https://doi.org/10.1098/rsos.191375)\
+  [Registered report]{.badge}
 - Talamini, F., Vigl, J., Doerr, E., Grassi, M., Carretti, B. (2023). Auditory and visual mental imagery in musicians and nonmusicians. *Musicae Scientiae*, 27, 428–441. [DOI](https://doi.org/10.1177/10298649211062724)
 
 ### 2022
@@ -50,13 +55,16 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 - Silvestri, V., Grassi, M., Nava, E. (2021). Face in collision: emotional looming stimuli modulate interpersonal space across development and gender. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-021-01590-7)
 - Moret, B., Camilleri Gorrieri, R., Grassi, M., Campana, G. (2021). Cognitive exergame training and transcranial random noise stimulation effects on executive control in healthy young adults. *Neuropsychology*. [DOI](https://doi.org/10.1037/neu0000745)
 - Talamini, F., Blain, S., Ginzburg, J., Houix, O., Bouchet, P., Grassi, M., Tillmann, B., Caclin, A. (2021). Auditory and visual short-term memory: influence of material type, contour, and musical expertise. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-021-01519-0)
-- Bayramova, R., Toffalini, E., Bonato, M., Grassi, M. (2021). Auditory selective attention under working memory load. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-020-01437-7)
+- Bayramova, R., Toffalini, E., Bonato, M., Grassi, M. (2021). Auditory selective attention under working memory load. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-020-01437-7)\
+  [Preregistered]{.badge}
 
 ### 2020
 
-- Grassi, M., Crotti, C., Giofrè, D., Boedker, I., Toffalini, E. (2020). Two replications of Raymond, Shapiro, and Arnell (1992), The Attentional Blink. *Behavior Research Methods*. [DOI](https://doi.org/10.3758/s13428-020-01457-6) · [Data and code (OSF)](https://osf.io/hp9nk/)
+- Grassi, M., Crotti, C., Giofrè, D., Boedker, I., Toffalini, E. (2020). Two replications of Raymond, Shapiro, and Arnell (1992), The Attentional Blink. *Behavior Research Methods*. [DOI](https://doi.org/10.3758/s13428-020-01457-6)\
+  [Preregistered]{.badge} [Open materials](https://osf.io/hp9nk/){.badge}
 - Pitteri, M., Marchetti, M., Grassi, M., Priftis, K. (2020). Pitch height and brightness both contribute to elicit the SMARC effect: A replication study with expert musicians. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-020-01395-0)
-- Grassi, M., Mioni, G. (2020). Why damped sounds are perceived as shorter than ramped sounds. *Attention, Perception & Psychophysics*. [DOI](https://doi.org/10.3758/s13414-020-02059-2)
+- Grassi, M., Mioni, G. (2020). Why damped sounds are perceived as shorter than ramped sounds. *Attention, Perception & Psychophysics*. [DOI](https://doi.org/10.3758/s13414-020-02059-2)\
+  [Registered report]{.badge}
 
 ### 2019
 
