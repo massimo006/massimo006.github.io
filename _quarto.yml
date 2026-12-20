@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Massimo Grassi"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: index.qmd#talks
+        text: Talks
+      - href: index.qmd#contact
+        text: Contact
+  page-footer:
+    center: "© Massimo Grassi · University of Padua"
+
+format:
+  html:
+    theme: default
+    mainfont: "EB Garamond, Georgia, serif"
+    fontsize: 1.2em
+    linkcolor: "#111111"
+    css: styles.css
+    toc: false
+    lang: en-GB
+    smooth-scroll: true

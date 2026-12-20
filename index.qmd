@@ -1,0 +1,54 @@
+---
+title: "Massimo Grassi"
+subtitle: "Associate Professor of General Psychology<br>Department of General Psychology, University of Padua"
+pagetitle: "Massimo Grassi · University of Padua"
+---
+
+![](foto.jpg){.ritratto fig-alt="Portrait of Massimo Grassi"}
+
+## Bio {#bio}
+
+I work on the psychology of perception, particularly auditory perception, music cognition and the interplay between sensory and cognitive processes. With Francesca Talamini, I conceived and coordinated Music Ensemble, a multi-lab study involving 35 research units in 16 countries, which received a SIPS Commendation in 2026.
+
+With the Italian National Institute for Astrophysics (INAF), I study the sonification of astronomical data. Since 2017 I have promoted open science and reproducible research: I am a founding member of the Italian Reproducibility Network and Vice-President of the Italian Psychological Association (AIP).
+
+## CV {#cv}
+
+2018–present · Associate Professor, University of Padua\
+2006–2018 · Assistant Professor, University of Padua\
+2003–2006 · Postdoctoral Research Fellow, University of Udine\
+2004 · PhD in Experimental Psychology, University of Padua\
+National Scientific Qualification as Full Professor (11/E1)
+
+[Download the full CV (PDF)](cv-grassi.pdf)
+
+## Selected publications {#publications}
+
+1. Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30.\
+   [DOI](https://doi.org/10.1177/25152459251379432){.link}
+
+2. Talamini, F.\*, Grassi, M.\*, Altoè, G., et al. (2026). Music Ensemble: a large dataset on musicianship, cognition, and personality in musicians and nonmusicians. *Scientific Data*.\
+   [DOI](https://doi.org/10.1038/s41597-026-06654-0){.link}
+
+3. Grassi, M., Felline, A., Orlandi, N., Toffanin, M., Goli, G. P., Senyuva, H. A., Migliardi, M., Contemori, G. (2024). PSYCHOACOUSTICS-WEB: a free online tool for the estimation of auditory thresholds. *Behavior Research Methods*.\
+   [DOI](https://doi.org/10.3758/s13428-024-02430-3){.link} [Online tool](https://psychoacoustics.dpg.psy.unipd.it/sito/){.link}
+
+4. Grassi, M., Crotti, C., Giofrè, D., Boedker, I., Toffalini, E. (2020). Two replications of Raymond, Shapiro, and Arnell (1992), The Attentional Blink. *Behavior Research Methods*.\
+   [DOI](https://doi.org/10.3758/s13428-020-01457-6){.link} [Data and code (OSF)](https://osf.io/hp9nk/){.link}
+
+5. Talamini, F., Altoè, G., Carretti, B., Grassi, M. (2017). Musicians have better memory than nonmusicians: A meta-analysis. *PLoS ONE*, 12(10), e0186773.\
+   [DOI](https://doi.org/10.1371/journal.pone.0186773){.link}
+
+[All publications](publications.qmd) · [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ) · [ORCID](https://orcid.org/0000-0002-3784-2784)
+
+## Recent talks {#talks}
+
+- December 2026 · *«Il dormiglione» di Woody Allen: come è cambiata la scienza dal 2000 al 2025*. «Cara scienza» workshop, University of Padua.
+- November 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. 34th Symposium on Perception and Cognition, Trieste.
+- September 2026 · *Musical consonance and tonal fusion: the perceptual roots of musical aesthetics*. Neuromus.it, Ca' Foscari University of Venice.
+- June 2026 · *Everything is cool when you are part of a team*. Mathematical Cognition and Learning Society, Padua.
+
+## Contact {#contact}
+
+[massimo.grassi@unipd.it](mailto:massimo.grassi@unipd.it)\
+Department of General Psychology, Via Venezia 8, 35131 Padua, Italy
