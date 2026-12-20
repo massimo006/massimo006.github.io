@@ -27,7 +27,14 @@ Since 2017 I have promoted open science and reproducible research: I am a foundi
 
 Both versions are in Italian.
 
-## Selected publications {#publications}
+## Publications {#publications}
+
+For the full publication list, [click here](publications.qmd).\
+[Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ) · [ORCID](https://orcid.org/0000-0002-3784-2784) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) · [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012)
+
+### Selected publications
+
+A small selection of papers that represent my current work.
 
 1. Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30.\
    [DOI](https://doi.org/10.1177/25152459251379432){.link} [Registered report]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
@@ -44,7 +51,6 @@ Both versions are in Italian.
 5. Talamini, F., Altoè, G., Carretti, B., Grassi, M. (2017). Musicians have better memory than nonmusicians: A meta-analysis. *PLoS ONE*, 12(10), e0186773.\
    [DOI](https://doi.org/10.1371/journal.pone.0186773){.link}
 
-[All publications](publications.qmd) · [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ) · [ORCID](https://orcid.org/0000-0002-3784-2784) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) · [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012)
 
 ## Tools and data {#tools}
 
