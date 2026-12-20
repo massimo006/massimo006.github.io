@@ -34,25 +34,67 @@ Both versions are in Italian.
 For the full publication list, [click here](publications.qmd).\
 [Google Scholar](https://scholar.google.it/citations?user=R0u22XYAAAAJ) · [ORCID](https://orcid.org/0000-0002-3784-2784) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=16230349200) · [Web of Science](https://www.webofscience.com/wos/author/record/I-8234-2012)
 
-### Selected publications
+### Main research lines
 
-A small selection of papers that represent my current work.
+::: {.linea}
+**Cognition in expert musicians and nonmusicians**\
+Is playing a musical instrument associated with improved performance in cognition?
 
-1. Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30.\
-   [DOI](https://doi.org/10.1177/25152459251379432){.link} [Registered report]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
+[Representative publication]{.etichetta} Grassi, M., Talamini, F., Altoè, G., et al. (2025). Do musicians have better short-term memory than nonmusicians? A multi-lab study. *Advances in Methods and Practices in Psychological Science*, 8(4), 1–30.\
+[DOI](https://doi.org/10.1177/25152459251379432){.link} [Registered report]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
+:::
 
-2. Talamini, F.\*, Grassi, M.\*, Altoè, G., et al. (2026). Music Ensemble: a large dataset on musicianship, cognition, and personality in musicians and nonmusicians. *Scientific Data*.\
-   [DOI](https://doi.org/10.1038/s41597-026-06654-0){.link} [Preregistered]{.badge} [Open data](https://osf.io/y97t3/overview){.badge}
+::: {.linea}
+**Mental representation of sounds**\
+How do we map sound attributes such as pitch, loudness and brightness onto space?
 
-3. Grassi, M., Felline, A., Orlandi, N., Toffanin, M., Goli, G. P., Senyuva, H. A., Migliardi, M., Contemori, G. (2024). PSYCHOACOUSTICS-WEB: a free online tool for the estimation of auditory thresholds. *Behavior Research Methods*.\
-   [DOI](https://doi.org/10.3758/s13428-024-02430-3){.link} [Online tool](https://psychoacoustics.dpg.psy.unipd.it/sito/){.link}
+[Representative publication]{.etichetta} Pitteri, M., Marchetti, M., Priftis, K., Grassi, M. (2017). Naturally together: pitch-height and brightness as coupled factors for eliciting the SMARC effect in non-musicians. *Psychological Research*, 81, 243–254.\
+[DOI](https://doi.org/10.1007/s00426-015-0713-6){.link}
+:::
 
-4. Grassi, M., Crotti, C., Giofrè, D., Boedker, I., Toffalini, E. (2020). Two replications of Raymond, Shapiro, and Arnell (1992), The Attentional Blink. *Behavior Research Methods*.\
-   [DOI](https://doi.org/10.3758/s13428-020-01457-6){.link} [Preregistered]{.badge} [Open materials](https://osf.io/hp9nk/){.badge}
+::: {.linea}
+**Multisensory and cross-modal perception**\
+Can sounds change what we see?
 
-5. Talamini, F., Altoè, G., Carretti, B., Grassi, M. (2017). Musicians have better memory than nonmusicians: A meta-analysis. *PLoS ONE*, 12(10), e0186773.\
-   [DOI](https://doi.org/10.1371/journal.pone.0186773){.link}
+[Representative publication]{.etichetta} Grassi, M., Casco, C. (2009). Audiovisual bounce-inducing effect: attention alone does not explain why the discs are bouncing. *Journal of Experimental Psychology: Human Perception and Performance*, 35, 235–243.
+:::
 
+::: {.linea}
+**Ecological acoustics**\
+Can we tell the physical properties of an object from its sound?
+
+[Representative publication]{.etichetta} Grassi, M. (2005). Do we hear size or sound? Balls dropped on plates. *Perception & Psychophysics*, 67, 274–284.
+:::
+
+::: {.linea}
+**Subjective duration**\
+Why do sounds with the same physical duration seem to last different amounts of time? For example, sounds that fade out are perceived as shorter than sounds that fade in.
+
+[Representative publication]{.etichetta} Grassi, M., Darwin, C. J. (2006). The subjective duration of ramped and damped sounds. *Perception & Psychophysics*, 68, 1382–1392.
+:::
+
+::: {.linea}
+**Sonification of astronomical data**\
+Can listening to astrophysical data help us explore them?
+
+[Representative publication]{.etichetta} Guiotto Nai Fovino, L., Zanella, A., Grassi, M. (2024). Evaluation of the effectiveness of sonification for time-series data exploration. *The Astronomical Journal*, 167(4).\
+[DOI](https://doi.org/10.3847/1538-3881/ad2943){.link}
+:::
+
+::: {.linea}
+**Replication and research methods**\
+I run direct replications of classic findings, and contribute to registered reports and shared standards for psychological research.
+
+[Representative publication]{.etichetta} Grassi, M., Crotti, C., Giofrè, D., Boedker, I., Toffalini, E. (2020). Two replications of Raymond, Shapiro, and Arnell (1992), The Attentional Blink. *Behavior Research Methods*.\
+[DOI](https://doi.org/10.3758/s13428-020-01457-6){.link} [Preregistered]{.badge} [Open materials](https://osf.io/hp9nk/){.badge}
+:::
+
+::: {.linea}
+**Tools for psychology and psychoacoustics**\
+I develop free software for psychoacoustic experiments and auditory threshold estimation, from MATLAB toolboxes to web apps that run on any device.
+
+[Representative publication]{.etichetta} Grassi, M., Soranzo, A. (2009). MLP: a MATLAB toolbox for rapid and reliable auditory threshold estimation. *Behavior Research Methods*, 41, 20–28.
+:::
 
 ## Tools and data {#tools}
 

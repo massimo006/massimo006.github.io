@@ -53,3 +53,8 @@ img.foto-libera { width: 200px; max-width: 100%; filter: grayscale(1); margin-to
 svg.bsky { vertical-align: -0.125em; }
 .social-top { margin-top: 0; margin-bottom: 1.2em; }
 #title-block-header { margin-top: 3em; }
+
+/* Linee di ricerca */
+.linea { margin: 0 0 1.6em; }
+.linea p { margin-bottom: 0.4em; }
+.etichetta { font-size: 0.72em; letter-spacing: 0.1em; text-transform: uppercase; color: #444; margin-right: 0.4em; }
