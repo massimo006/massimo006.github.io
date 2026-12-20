@@ -45,3 +45,9 @@ a.badge:hover { background: #444; }
 
 /* Foto della sezione Away from the lab */
 img.foto-libera { width: 200px; max-width: 100%; filter: grayscale(1); margin-top: 0.5em; }
+
+/* Icone social */
+.social { display: flex; gap: 1em; font-size: 1.4em; margin-top: 0.8em; }
+.social a { text-decoration: none; color: #111; }
+.social a:hover, .navbar .nav-link:hover { color: #555 !important; }
+svg.bsky { vertical-align: -0.125em; }
