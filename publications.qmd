@@ -51,7 +51,8 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 ### 2022
 
 - Misdariis, N., Ozcan, E., Grassi, M., Pauletto, S., Barrass, S., Bresin, R., Susini, P. (2022). Sound experts' perspectives on astronomy sonification projects. *Nature Astronomy*, 6, 1249–1255. [DOI](https://doi.org/10.1038/s41550-022-01821-w)
-- Rozzi, C. A., Voltini, A., Antonacci, A., Nucci, M., Grassi, M. (2022). A listening experiment comparing the timbre of two Stradivari with other violins. *Journal of the Acoustical Society of America*, 151, 443–450. [DOI](https://doi.org/10.1121/10.0009320)
+- Rozzi, C. A., Voltini, A., Antonacci, A., Nucci, M., Grassi, M. (2022). A listening experiment comparing the timbre of two Stradivari with other violins. *Journal of the Acoustical Society of America*, 151, 443–450. [DOI](https://doi.org/10.1121/10.0009320)\
+  [Open data](https://osf.io/aws49/overview){.badge} [Open materials](https://osf.io/aws49/overview){.badge}
 
 ### 2021
 
