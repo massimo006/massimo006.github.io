@@ -67,7 +67,7 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
   [Preregistered]{.badge} [Open materials](https://osf.io/hp9nk/){.badge}
 - Pitteri, M., Marchetti, M., Grassi, M., Priftis, K. (2020). Pitch height and brightness both contribute to elicit the SMARC effect: A replication study with expert musicians. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-020-01395-0)
 - Grassi, M., Mioni, G. (2020). Why are damped sounds perceived as shorter than ramped sounds? *Attention, Perception & Psychophysics*. [DOI](https://doi.org/10.3758/s13414-020-02059-2)\
-  [Registered report]{.badge}
+  [Registered report]{.badge} [Open data](https://osf.io/bg49u/overview){.badge} [Open materials](https://osf.io/bg49u/overview){.badge}
 
 ### 2019
 
