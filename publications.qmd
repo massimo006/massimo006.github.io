@@ -17,7 +17,7 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 ### 2026
 
 - Mariconda, A., Grassi, M., Guiotto Nai Fovino, L., Agostini, T., Murgia, M., Prpic, V. (2026). Exploring the potential interplay between pitch and loudness in the SMARC effect: A registered report. *Attention, Perception & Psychophysics*. [DOI](https://doi.org/10.3758/s13414-026-03379-5)\
-  [Registered report]{.badge}
+  [Registered report]{.badge} [Open data](https://osf.io/kqm6x/overview){.badge} [Open materials](https://osf.io/kqm6x/overview){.badge}
 - Ecarnot, F., Brattico, E., Camurri, A., et al. (2026). The sound of longevity: Music and technology for healthy aging. *Aging Clinical and Experimental Research*. [DOI](https://doi.org/10.1007/s40520-026-03410-7)
 - Román-Caballero, R., Başkent, D., Caclin, A., et al. (2026). Common evidence, multiple interpretations: Commentaries on a multilab study on musicians' short-term memory. *Advances in Methods and Practices in Psychological Science*. [DOI](https://doi.org/10.1177/25152459261445951)
 - Talamini, F.\*, Grassi, M.\*, Altoè, G., et al. (2026). Music Ensemble: a large dataset on musicianship, cognition, and personality in musicians and nonmusicians. *Scientific Data*. [DOI](https://doi.org/10.1038/s41597-026-06654-0)\
@@ -60,7 +60,7 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 - Moret, B., Camilleri Gorrieri, R., Grassi, M., Campana, G. (2021). Cognitive exergame training and transcranial random noise stimulation effects on executive control in healthy young adults. *Neuropsychology*. [DOI](https://doi.org/10.1037/neu0000745)
 - Talamini, F., Blain, S., Ginzburg, J., Houix, O., Bouchet, P., Grassi, M., Tillmann, B., Caclin, A. (2021). Auditory and visual short-term memory: influence of material type, contour, and musical expertise. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-021-01519-0)
 - Bayramova, R., Toffalini, E., Bonato, M., Grassi, M. (2021). Auditory selective attention under working memory load. *Psychological Research*. [DOI](https://doi.org/10.1007/s00426-020-01437-7)\
-  [Preregistered]{.badge}
+  [Preregistered]{.badge} [Open data](https://osf.io/uh9dq/overview){.badge}
 
 ### 2020
 
