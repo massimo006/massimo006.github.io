@@ -11,7 +11,8 @@ Up-to-date lists are also on [Google Scholar](https://scholar.google.it/citation
 
 ### In press
 
-- Grassi, M., Actis Grosso, R., Nucci, M., Vidotto, G. (in press). Commento a «Due fattori di unificazione fra note musicali: la vicinanza temporale e la vicinanza tonale» (Bozzi e Vicario, 1960). *Giornale Italiano di Psicologia*.
+- Grassi, M., Actis Grosso, R., Nucci, M., Vidotto, G. (in press). Commento a «Due fattori di unificazione fra note musicali: la vicinanza temporale e la vicinanza tonale» (Bozzi e Vicario, 1960). *Giornale Italiano di Psicologia*.\
+  [Open materials](https://doi.org/10.5281/zenodo.22676290){.badge}
 
 ### 2026
 
